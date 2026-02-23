@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# TensorBoard logs
+tensorboard_logs/
+
+# General logs
+logs/
+*.log
